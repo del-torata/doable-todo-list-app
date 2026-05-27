@@ -86,7 +86,6 @@ An offline, single‑device to‑do app built with Flutter and SQLite. Features 
 ### Built With Flutter
 
 Flutter is an open source framework developed and supported by Google. App Developers use Flutter to build mobile apps for multiple platforms (iOS/android) with a single codebase. <br><br>
-<img src="https://storage.googleapis.com/cms-storage-bucket/d113e56856107a174445.svg" style="height:50px; width:150px;">
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -274,7 +273,7 @@ t.repeatRule?.startsWith("Weekly") == true
 ## 📱 Screenshots
 
 <p align="center">
-<img src="/img/home-preview.png" style="height:40vh; width:auto;"> <img src="/img/add-task-preview.png" style="height:40vh; width:auto;"> <img src="/img/edit-task-preview.png" style="height:40vh; width:auto;"> <img src="/img/filter-preview.png" style="height:40vh; width:auto;"> <img src="/img/notification-preview.png" style="height:40vh; width:auto;">    
+<img src="/img/home-preview.png" style="height:auto; width:auto;"> <img src="/img/add-task-preview.png" style="height:auto; width:auto;"> <img src="/img/edit-task-preview.png" style="height:auto; width:auto;"> <img src="/img/filter-preview.png" style="height:auto; width:auto;"> <img src="/img/notification-preview.png" style="height:auto; width:auto;">    
 </p>
 
 <!-- ROADMAP -->
