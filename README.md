@@ -273,7 +273,7 @@ t.repeatRule?.startsWith("Weekly") == true
 ## 📱 Screenshots
 
 <p align="center">
-<img src="/img/home-preview.png" style="height:300px; width:auto;"> <img src="/img/add-task-preview.png" style="height:auto; width:auto;"> <img src="/img/edit-task-preview.png" style="height:auto; width:auto;"> <img src="/img/filter-preview.png" style="height:auto; width:auto;"> <img src="/img/notification-preview.png" style="height:auto; width:auto;">    
+<img src="/img/home-preview.png" style="height:500px; width:auto;"> <img src="/img/add-task-preview.png" style="height:500px; width:auto;"> <img src="/img/edit-task-preview.png" style="height:500px; width:auto;"> <img src="/img/filter-preview.png" style="height:500px; width:auto;"> <img src="/img/notification-preview.png" style="height:500px; width:auto;">    
 </p>
 
 <!-- ROADMAP -->
